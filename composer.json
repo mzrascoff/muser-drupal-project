@@ -206,9 +206,6 @@
             ]
         },
         "patches": {
-            "d34dman/vanilla-icon-picker": {
-                "TypeError if JSON files do not include categories - https://github.com/AppoloDev/vanilla-icon-picker/issues/39": "patches/vanilla-icon-picker-fix-categories-issue.patch"
-            },
             "drupal/colorbox_media_video": {
                 "Add is_responsive_video field to colorbox media video fields": "https://www.drupal.org/files/issues/2022-07-27/3300344-3.colorbox_media_video--responsive-video-option.patch"
             },
@@ -222,12 +219,6 @@
             "drupal/entity_reference_revisions": {
                 "Views doesn't recognize relationship to host": "https://www.drupal.org/files/issues/2019-10-07/2799479-91-DO_NOT_COMMIT.patch",
                 "Use getSingularLabel() instead of deprecated getLowercaseLabel()": "https://www.drupal.org/files/issues/2022-06-14/entity-reference-revisions-3285576.patch"
-            },
-            "drupal/flag": {
-                "Add basic theming for Flagging entities": "https://www.drupal.org/files/issues/2019-01-28/2460141-9.theme-flagging-entity.patch"
-            },
-            "drupal/rabbit_hole": {
-                "TypeError: array_map(): Argument #2 ($array) must be of type array, null given in array_map()": "https://www.drupal.org/files/issues/2024-02-09/3375025--15152836-rabbit_hole--fix-enabled_types-config.patch"
             },
             "drupal/views_random_seed": {
                 "Random seed and page cache (and more)": "https://www.drupal.org/files/issues/2022-10-03/views_random_seed-fix_page_caching-3313251-2.patch"
